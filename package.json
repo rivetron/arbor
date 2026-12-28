@@ -31,28 +31,31 @@
 	"packageManager": "npm@12.0.2",
 	"dependencies": {
 		"clsx": "^2.1.1",
-		"motion": "^13.2.0",
-		"next": "16.3.4",
+		"motion": "^13.5.1",
+		"next": "16.5.3",
 		"next-themes": "^0.4.6",
-		"react": "^19.2.8",
-		"react-dom": "^19.2.8",
-		"tailwind-merge": "^3.6.0",
+		"react": "^19.3.1",
+		"react-dom": "^19.3.1",
+		"tailwind-merge": "^3.7.3",
 		"tailwindcss-animate": "^1.0.7"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.5.12",
-		"@commitlint/cli": "^21.2.2",
-		"@commitlint/config-conventional": "^21.2.2",
-		"@tailwindcss/postcss": "^4.3.3",
+		"@biomejs/biome": "^2.6.12",
+		"@commitlint/cli": "^21.3.0",
+		"@commitlint/config-conventional": "^21.3.0",
+		"@tailwindcss/postcss": "^4.3.5",
 		"@tailwindcss/typography": "^0.5.20",
-		"@types/node": "^26.4.1",
-		"@types/react": "^19.2.18",
-		"@types/react-dom": "^19.2.7",
-		"globals": "^17.12.0",
+		"@types/node": "^26.6.12",
+		"@types/react": "^19.3.4",
+		"@types/react-dom": "^19.3.0",
+		"globals": "^17.15.1",
 		"husky": "^9.1.7",
-		"lint-staged": "^17.5.0",
-		"postcss": "^8.5.28",
+		"lint-staged": "^17.7.1",
+		"postcss": "^8.5.35",
 		"tailwindcss": "^4.3.3",
-		"typescript": "^7.0.2"
+		"typescript": "^7.1.2"
+	},
+	"overrides": {
+		"postcss-selector-parser": "^6.1.6"
 	}
 }
