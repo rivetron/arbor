@@ -2,7 +2,7 @@
   <img src="logo.svg" alt="Logo">
 </p>
 
-# Arbor ✨
+# arbor ✨
 
 ![Node.js Version](https://img.shields.io/badge/Node.js-22%2B-339933?logo=nodedotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5%2B-007ACC?logo=typescript&logoColor=white)
@@ -12,7 +12,7 @@
 [![Vercel Deployment](https://img.shields.io/badge/Deployed%20on-Vercel-000000?logo=vercel&logoColor=white)](https://vercel.com)
 ![License](https://img.shields.io/badge/License-MIT-yellow?logo=open-source-initiative&logoColor=white)
 
-**Arbor** is a minimal yet powerful **Next.js** template designed for fast and scalable frontend development. It includes a pre-configured setup with **BiomeJS**, **Husky**, and **Commitlint** to ensure high code quality and a seamless developer experience.
+**arbor** is a minimal yet powerful **Next.js** template designed for fast and scalable frontend development. It includes a pre-configured setup with **BiomeJS**, **Husky**, and **Commitlint** to ensure high code quality and a seamless developer experience.
 
 ---
 
@@ -100,5 +100,5 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE.md) fi
 ## Acknowledgments 🙌
 
 - Built with **Next.js** for modern web applications.  
-- Inspired by the glow of **Arbor**, providing a blazing-fast starting point for frontend projects.
+- Inspired by the glow of **arbor**, providing a blazing-fast starting point for frontend projects.
 - Made with ❤️ for developers who value a structured and efficient setup.
